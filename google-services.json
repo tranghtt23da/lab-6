@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "664166919419",
+    "firebase_url": "https://vidufirebase-eca9a-default-rtdb.firebaseio.com",
+    "project_id": "vidufirebase-eca9a",
+    "storage_bucket": "vidufirebase-eca9a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:664166919419:android:b3391cd9747293c822145e",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1QIO3froY0xpiLNUwAoIqSCvJwaW2zHU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
